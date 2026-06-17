@@ -8,13 +8,13 @@ interface ReviewsSectionProps {
 
 export const ReviewsSection = ({ testimonials }: ReviewsSectionProps) => {
   return (
-    <section id="reviews" className="bg-[#fff7e6] py-16 sm:py-20">
+    <section id="reviews" className="bg-[#bd78e8] py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-12 text-center">
-          <p className="font-black uppercase tracking-[0.3em] text-orange-500">
+          <p className="font-black uppercase tracking-[0.3em] text-[#620E98]">
             What Our Clients Say
           </p>
-          <h2 className="mt-3 text-3xl font-black sm:text-5xl">
+          <h2 className="mt-3 text-3xl text-white sm:text-5xl">
             Happy Travellers
           </h2>
         </div>

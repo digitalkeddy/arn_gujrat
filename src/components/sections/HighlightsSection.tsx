@@ -11,7 +11,7 @@ export const HighlightsSection = ({ highlights }: HighlightsSectionProps) => {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <div>
-            <p className="font-black uppercase tracking-[0.3em] text-orange-500">
+            <p className="font-black uppercase tracking-[0.3em] text-[]">
               Package Highlights
             </p>
             <h2 className="mt-3 text-3xl font-black sm:text-5xl">
@@ -33,7 +33,7 @@ export const HighlightsSection = ({ highlights }: HighlightsSectionProps) => {
                   whileHover={{ y: -6 }}
                   className="rounded-[2rem] bg-slate-50 p-6 shadow-sm ring-1 ring-slate-100 hover:shadow-xl"
                 >
-                  <Icon className="mb-4 text-orange-500" size={34} />
+                  <Icon className="mb-4 text-[#620E98]" size={34} />
                   <h3 className="text-xl font-black">{item.title}</h3>
                   <p className="mt-2 text-sm text-slate-600">{item.text}</p>
                 </motion.div>

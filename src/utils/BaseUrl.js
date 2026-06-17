@@ -1,0 +1,1 @@
+export const BASE_URL="https://snow-narwhal-660215.hostingersite.com"

@@ -24,7 +24,7 @@ export const WhySection = ({ items }: WhySectionProps) => {
                 whileHover={{ y: -8, scale: 1.02 }}
                 className="rounded-[2rem] bg-gradient-to-br from-orange-50 to-white p-6 shadow-sm ring-1 ring-orange-100 transition hover:shadow-xl"
               >
-                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-orange-500 text-white shadow-lg shadow-orange-200">
+                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#3A0243] text-white shadow-lg shadow-orange-200">
                   <Icon size={26} />
                 </div>
                 <h3 className="text-xl font-black">{item.title}</h3>

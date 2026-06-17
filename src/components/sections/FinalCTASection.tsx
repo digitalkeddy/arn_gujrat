@@ -23,7 +23,7 @@ export const FinalCTASection = ({ openQuote }: FinalCTASectionProps) => {
         </p>
         <button
           onClick={() => openQuote()}
-          className="mt-8 inline-flex rounded-full bg-orange-500 px-8 py-4 font-black text-white shadow-xl transition hover:-translate-y-1 hover:bg-orange-600"
+          className="mt-8 inline-flex rounded-full bg-[#620E98] px-8 py-4 font-black text-white shadow-xl transition hover:-translate-y-1 hover:bg-[#9e02ff]"
         >
           Get Free Quote
         </button>

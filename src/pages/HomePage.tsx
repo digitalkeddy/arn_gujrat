@@ -21,6 +21,13 @@ import {
   whyChooseUs,
 } from "../data/baliData";
 
+import { PackageDetails } from "../components/sections/PackageDetails";
+import { TrustStrip } from "../components/sections/TrustStripIcons";
+import TripPhotos from "../components/sections/TripPhotoWithVideo";
+import AnnouncementBar from "../components/sections/AnnouncementBar";
+import { AttractionsSection } from "../components/sections/Attraction";
+
+
 export default function HomePage() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [quoteOpen, setQuoteOpen] = useState(false);
@@ -50,15 +57,18 @@ export default function HomePage() {
 
   return (
     <main className="min-h-screen overflow-x-hidden bg-[#fff8ed] text-slate-900">
+      <AnnouncementBar/>
       <Header
         email={contactInfo.email}
         menuOpen={menuOpen}
         setMenuOpen={setMenuOpen}
         openQuote={openQuote}
       />
+     <div id="hero">
 
-      <HeroSection openQuote={openQuote} />
-
+      <HeroSection openQuote={openQuote}   />
+     </div>
+      <TrustStrip/>
       <WhySection items={whyChooseUs} />
 
       <PackagesSection
@@ -67,15 +77,26 @@ export default function HomePage() {
         openQuote={openQuote}
       />
 
-      <LocationsSection locations={baliLocations} />
+      {/* <LocationsSection locations={baliLocations} /> */}
+      <AttractionsSection/>
+      <div id="destinations">
 
+      <div id="trip">
+
+      {/* <TripPhotos /> */}
+      </div>
+      </div>
+      <PackageDetails/>
       <HighlightsSection highlights={highlights} />
 
       <ReviewsSection testimonials={testimonials} />
 
       <FinalCTASection openQuote={openQuote} />
 
+      <div id="faq">
+
       <FAQSection faqs={faqs} />
+      </div>
 
       <Footer email={contactInfo.email} phone={contactInfo.phone} />
 
